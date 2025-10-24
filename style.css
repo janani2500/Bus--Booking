@@ -1,0 +1,507 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #fff;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #333;
+  padding: 15px 20px;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff6600;
+}
+
+/* Home Section */
+.home {
+  background: url('bus-09.jpg') no-repeat center center/cover;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.home-content {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 12px;
+  max-width: 600px;
+}
+
+.home h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.home p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.home button {
+  padding: 12px 25px;
+  font-size: 1rem;
+  background: #ff6600;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.home button:hover {
+  background: #cc5500;
+}
+
+/* About */
+.about {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.bus-gallery {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.bus-card {
+  text-align: center;
+}
+
+.bus-card img {
+  width: 220px;
+  height: 150px;
+  border-radius: 10px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.bus-card img:hover {
+  transform: scale(1.05);
+}
+
+.bus-card p {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.about button {
+  margin-top: 30px;
+  padding: 12px 25px;
+  font-size: 1rem;
+  background: #ff6600;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.about button:hover {
+  background: #cc5500;
+}
+
+/* Booking */
+.booking {
+  padding: 60px 20px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.booking h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.booking form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 350px;
+  margin: auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.booking input, 
+.booking select {
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.booking button {
+  padding: 12px;
+  font-size: 1rem;
+  background: #ff6600;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.booking button:hover {
+  background: #cc5500;
+}
+
+/* Map */
+.map {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.map h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.map iframe {
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.layout-images {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.layout-images img {
+  border-radius: 10px;
+  width: 300px;
+  height: auto;
+  transition: transform 0.3s;
+}
+
+.layout-images img:hover {
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  font-size: 0.9rem;
+}
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #fff;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #333;
+  padding: 15px 20px;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff6600;
+}
+
+.menu-btn {
+  display: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Home Section */
+.home {
+  background-image: url('bus-09.jpg') no-repeat center center/cover;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.home-content {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 12px;
+  max-width: 600px;
+}
+
+.home h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.home p {
+  font-size: 1.2rem;
+}
+
+/* About */
+.about {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.bus-gallery {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.bus-card {
+  text-align: center;
+}
+
+.bus-card img {
+  width: 320px;
+  height: 300px;
+  /*border-radius: 10px;*/
+  /*object-fit: cover;*/
+  transition: transform 0.3s;
+}
+
+.bus-card img:hover {
+  transform: scale(1.05);
+}
+
+.bus-card p {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+/* Booking */
+.booking {
+  padding: 60px 20px;
+  background: #f9f9f9;
+  text-align: center;
+  background-image: url('bus-10.jpg');
+  background-position: center;
+  background-size: cover;
+}
+
+.booking h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.booking form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 350px;
+  margin: auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.booking input, 
+.booking select {
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.booking button {
+  padding: 12px;
+  font-size: 1rem;
+  background: #ff6600;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.booking button:hover {
+  background: #cc5500;
+}
+
+/* Map */
+.map {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.map iframe {
+  border: none;
+  border-radius: 10px;
+  width: 100%;
+  height: 300px;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  font-size: 0.9rem;
+}
+
+/* ===============================
+   RESPONSIVE MEDIA QUERIES
+   =============================== */
+@media (max-width: 992px) {
+  .home h1 {
+    font-size: 2.2rem;
+  }
+  .home p {
+    font-size: 1rem;
+  }
+  .bus-card img {
+    width: 180px;
+    height: 120px;
+  }
+}
+/* Hide menu button on big screens */
+.menu-btn {
+  display: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;                 /* hide menu by default */
+    flex-direction: column;
+    background: #333;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    padding: 15px;
+  }
+
+  .nav-links.active {
+    display: flex;                 /* show when active */
+  }
+
+  .menu-btn {
+    display: block;                /* show menu icon */
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+
+  .nav-links a {
+    color: white;
+    text-decoration: none;
+    display: block;
+  }
+}
+
+
+
+@media (max-width: 576px) {
+  .home-content {
+    padding: 20px;
+  }
+  .home h1 {
+    font-size: 1.6rem;
+  }
+  .home p {
+    font-size: 0.9rem;
+  }
+  .bus-card img {
+    width: 100%;
+    height: auto;
+  }
+  .booking form {
+    width: 100%;
+  }
+}
